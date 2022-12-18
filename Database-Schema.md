@@ -1,0 +1,1 @@
+![Schema](https://raw.githubusercontent.com/martinyip220/AirBnB-Clone/main/airbnb_dbdiagram.png)
